@@ -2,4 +2,4 @@
 
 ## Useful Links:
 
-- Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/17
+- Backend Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/17
